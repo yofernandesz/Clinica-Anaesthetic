@@ -9,6 +9,31 @@
   <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-8.0-0E1728?labelColor=293E65" alt="MySQL 8.0" /></a>
 </p>
 
+## Visão do sistema
+
+<p align="center">
+  <a href="docs/assets/agenda.webp"><img src="docs/assets/agenda.webp" width="900" alt="Lista de agendamentos com quatro exemplos que mostram cliente, profissional, procedimento, sala, data, status e ações de edição e exclusão" /></a>
+</p>
+
+<p align="center"><em>Agenda cirúrgica preenchida com dados fictícios para demonstração.</em></p>
+
+<details>
+<summary>Ver a tela de login e os painéis</summary>
+
+### Login
+
+<a href="docs/assets/login.webp"><img src="docs/assets/login.webp" width="420" alt="Tela de login com campos de e-mail e senha, botão Entrar e link de cadastro" /></a>
+
+### Painel do usuário
+
+<a href="docs/assets/painel-usuario.webp"><img src="docs/assets/painel-usuario.webp" width="760" alt="Painel do usuário com atalhos para clientes, procedimentos, profissionais, salas cirúrgicas e agendamentos" /></a>
+
+### Painel do administrador
+
+<a href="docs/assets/painel-administrador.webp"><img src="docs/assets/painel-administrador.webp" width="760" alt="Painel administrativo com atalhos para gestão de usuários, desbloqueio de contas, troca de senha e histórico de agendamentos" /></a>
+
+</details>
+
 ## Funcionalidades
 
 | Módulo | O que faz |
