@@ -1,0 +1,11 @@
+node_modules/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+
+# Backups locais e exportação com registros
+*.rar
+/clinica_anaesthetic.sql
